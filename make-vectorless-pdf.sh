@@ -1,0 +1,1 @@
+source .venv/bin/activate && python3 run_pageindex.py --pdf_path ./data/master-circular-for-mutual-fund.pdf

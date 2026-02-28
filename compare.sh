@@ -1,0 +1,1 @@
+PDF_PATH=./data/master-circular-for-mutual-fund.pdf TREE_PATH=./results/master-circular-for-mutual-fund_structure.json ./scripts/compare-query.sh "How Mutual fund select benchamrk indices?"
